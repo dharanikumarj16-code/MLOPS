@@ -1,0 +1,25 @@
+{
+  "model_name": "logreg",
+  "estimator": "LogisticRegression",
+  "trained_at": "2026-12-30T17:31:41.047459+00:00",
+  "metrics": {
+    "train_accuracy": 0.8,
+    "test_accuracy": 0.75,
+    "f1": 0.0,
+    "roc_auc": 0.5333
+  },
+  "features": [
+    "num__distance_km",
+    "num__scheduled_mins",
+    "num__dep_hour",
+    "num__day_of_week",
+    "num__rain_mm",
+    "num__hist_speed_kmph",
+    "cat__bus_type_express",
+    "cat__bus_type_sleeper",
+    "cat__bus_type_standard",
+    "cat__route_id_CHN-CBE",
+    "cat__route_id_MDU-CBE",
+    "cat__route_id_VPM-CBE"
+  ]
+}
