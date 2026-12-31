@@ -31,8 +31,8 @@ jobs:
       - name: Run training script
         run: python train.py
 
-      - name: Run unit tests
-        run: python -m unittest discover -s tests -v
+      - name: Run pytest
+        run: pytest -v
 
       - name: Build Docker image
         run: docker build -t bus-delay-predictor .

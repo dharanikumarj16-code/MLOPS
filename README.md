@@ -30,7 +30,7 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 python train.py
-python -m unittest discover -s tests -v
+pytest -v
 uvicorn app:app --reload
 ```
 
