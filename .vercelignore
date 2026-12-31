@@ -1,0 +1,14 @@
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+mlruns
+mlflow.db
+mlartifacts
+.git
+.github
+tests
+Dockerfile
+docker-compose.yml
+README.md
+requirements-train.txt

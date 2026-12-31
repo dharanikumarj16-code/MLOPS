@@ -1,12 +1,12 @@
 {
-  "model_name": "logreg",
-  "estimator": "LogisticRegression",
-  "trained_at": "2026-12-30T17:31:41.047459+00:00",
+  "model_name": "gb",
+  "estimator": "GradientBoostingClassifier",
+  "trained_at": "2026-12-31T07:56:07.001020+00:00",
   "metrics": {
-    "train_accuracy": 0.8,
-    "test_accuracy": 0.75,
-    "f1": 0.0,
-    "roc_auc": 0.5333
+    "train_accuracy": 1.0,
+    "test_accuracy": 0.7,
+    "f1": 0.3077,
+    "roc_auc": 0.7672
   },
   "features": [
     "num__distance_km",
